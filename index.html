@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monster: The Tenma Dilemma</title>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<section id="intro">
+ <div class="poster">
+  <svg viewBox="0 0 400 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+   <defs><pattern id="d" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="1.5" fill="#0c1413"/></pattern></defs>
+   <circle cx="200" cy="230" r="125" fill="#efece2"/><circle cx="200" cy="230" r="125" fill="url(#d)" opacity=".4"/>
+   <path d="M188 180h24v38h38v24h-38v38h-24v-38h-38v-24h38z" fill="#c2272d"/>
+   <path d="M40 0L10 600M110 0L80 600M190 0L160 600M270 0L240 600M350 0L320 600M430 0L400 600" stroke="#efece2" stroke-width="1.5" opacity=".25"/>
+   <path d="M95 600L120 360Q200 320 280 360L305 600Z" fill="#050808"/>
+   <circle cx="200" cy="325" r="34" fill="#050808"/><path d="M165 316Q200 270 235 316Q200 298 165 316Z" fill="#050808"/>
+   <rect x="250" y="500" width="64" height="48" rx="6" fill="#050808" stroke="#efece2" stroke-width="3"/><path d="M282 512v24M270 524h24" stroke="#c2272d" stroke-width="5"/>
+   <g fill="#050808"><circle cx="345" cy="470" r="10"/><path d="M335 600l4-120h12l4 120z"/></g>
+  </svg>
+  <div class="ptitle">
+   <span class="tag">A choice-driven story</span>
+   <h1>The Tenma Dilemma</h1>
+   <p>November 1995. One night in Frankfurt. One doctor. Every choice leaves a mark.</p>
+   <button onclick="castPage(0)">Begin the night</button>
+  </div>
+ </div>
+</section>
+
+
+<section id="cast" class="page hide"></section>
+
+
+<section id="game" class="page hide">
+  <span class="tag" id="act"></span>
+  <h2 id="title"></h2>
+  <div class="dim" id="sub"></div>
+  <div class="meter">
+    <div class="row dim"><span>Ruthless</span><span id="mlabel"></span><span>Compassionate</span></div>
+    <div class="track"><div class="mark" id="mark"></div></div>
+  </div>
+  <div id="story" title="Click to skip the typing"></div>
+<section id="game" class="page hide">
+  <span class="tag" id="act"></span>
+  <h2 id="title"></h2>
+  <div class="dim" id="sub"></div>
+  <div class="meter">
+    <div class="row dim"><span>Ruthless</span><span id="mlabel"></span><span>Compassionate</span></div>
+    <div class="track"><div class="mark" id="mark"></div></div>
+  </div>
+  <div id="scene-art" class="scene-art"></div>
+  <div id="story" title="Click to skip the typing"></div>
+  <div id="bridge"></div>
+  <div id="choices"></div>
+  <details><summary>Your journal</summary><ol id="log"></ol></details>
+</section>
+  <div id="bridge"></div>
+  <div id="choices"></div>
+  <details><summary>Your journal</summary><ol id="log"></ol></details>
+</section>
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>
