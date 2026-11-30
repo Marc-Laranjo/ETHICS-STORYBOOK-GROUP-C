@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monster: The Tenma Dilemma</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+<section id="intro">
+  <div class="poster">
+    <img class="poster-img" src="https://raw.githubusercontent.com/Marc-Laranjo/ETHICS-STORYBOOK-GROUP-C/refs/heads/main/Anime%20Group%20Portrait%20in%20Rain%20and%20Lightning.gif" alt="Cover art">
+    <div class="ptitle">
+      <span class="tag">Monster: Interactive Storybook</span>
+      <h1>The Crossroads of Conscience</h1>
+      <p>November 1995. One night in Frankfurt. One doctor. Every choice leaves a mark.</p>
+      <button onclick="castPage(0)">Begin the night</button>
+    </div>
+  </div>
+</section>
+
+<section id="cast" class="page hide"></section>
+
+<section id="game" class="page hide">
+  <span class="tag" id="act"></span>
+  <h2 id="title"></h2>
+  <div class="dim" id="sub"></div>
+  <div class="meter">
+    <div class="row dim"><span>Ruthless</span><span id="mlabel"></span><span>Compassionate</span></div>
+    <div class="track"><div class="mark" id="mark"></div></div>
+  </div>
+  <div id="scene-art" class="scene-art"></div>
+  <div id="story" title="Click to skip the typing"></div>
+  <div id="bridge"></div>
+  <div id="choices"></div>
+  <button id="back" class="ghost hide">← Previous</button>
+  <details><summary>Your journal</summary><ol id="log"></ol></details>
+</section>
+
+<section id="transition" class="page hide">
+  <div id="trans-art" class="scene-art"></div>
+  <p id="trans-text" class="dim"></p>
+  <button id="trans-next">Continue</button>
+</section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
